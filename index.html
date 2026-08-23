@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="responsiveness.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="https://cdn.tailwindcss.com"></script>
     <link
         href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
         rel="stylesheet">
@@ -208,15 +209,16 @@
             </div>
         </section>
 
-        <sections class="recent-work" id="recent-work">
-            <button class="left">&lt;</button>
-            <button class="right">&gt;</button>
+        <sections class="recent-work p-2" id="recent-work">
             <h3 class="skill-heading recent-work-heading">Recent Work</h3>
             <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ex, voluptatem velit vero nam totam iusto dicta
                 consequuntur illo repudiandae quisquam quia magnam minus doloremque placeat quo quibusdam in
                 perferendis! Sunt sit fuga nam sed sint!</p>
-
-            <div class="cards-container">
+                
+                <div class="cards-container w-[800px] overflow-hidden position-relative border-red-600 border-2 ">
+                    <div class="allCards w-full overflow-scroll flex items-center">
+                <button class="left">&lt;</button>
+                <button class="right">&gt;</button>
                 <div class="cards card1">
                     <img src="Assets/projects pics/love Tester through AI.png" alt="project image">
                     <div class="card-info">
@@ -249,6 +251,24 @@
                             quisquam tempore vel.</p>
                     </div>
                 </div>
+                <div class="cards card1">
+                    <img src="Assets/projects pics/love Tester through AI.png" alt="project image">
+                    <div class="card-info">
+                        <h4>Ai Love Tester Card 4</h4>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit est voluptate odit
+                            quisquam tempore vel.</p>
+                    </div>
+                </div>
+                <div class="cards card1 ">
+                    <img src="Assets/projects pics/love Tester through AI.png" alt="project image">
+                    <div class="card-info">
+                        <h4>Ai Love Tester Card 4</h4>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit est voluptate odit
+                            quisquam tempore vel.</p>
+                    </div>
+                </div>
+                </div>
+                
             </div>
         </sections>
         <section class="getInTouch" id="get-in-touch">
